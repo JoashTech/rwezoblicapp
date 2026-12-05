@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Background gradient -->
+    <item>
+        <shape>
+            <gradient
+                android:startColor="#1a237e"
+                android:endColor="#283593"
+                android:angle="135" />
+        </shape>
+    </item>
+
+    <!-- Optional: Add pattern or design -->
+    <item>
+        <shape>
+            <solid android:color="#00000000" />
+        </shape>
+    </item>
+</layer-list>
