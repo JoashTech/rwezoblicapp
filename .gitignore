@@ -43,3 +43,7 @@ key.properties
 # Operating system files
 .DS_Store
 Thumbs.db
+
+# Compiled Android release packages
+*.aab
+*.apk
